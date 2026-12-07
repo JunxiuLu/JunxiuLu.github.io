@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+Hi! I am Junxiu Lu (卢俊秀), you can also call me Jason for convenience.
+
 Academic
 ------
 I am a senior undergraduate student from Department of Automation / Xinya College, Tsinghua University, majoring in Automation. 
