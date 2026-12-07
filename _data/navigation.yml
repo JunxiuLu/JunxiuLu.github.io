@@ -32,5 +32,5 @@ main:
 #  - title: "Guide"
 #    url: /markdown/
 
-- title: "Personal"
-  url: /personal/
+# - title: "Personal"
+#   url: /personal/
