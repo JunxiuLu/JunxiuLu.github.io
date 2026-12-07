@@ -7,7 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am Junxiu Lu, and you can also call me Jason. If you'd like to know how to pronounce my name, try "Jwin-shiow Loo", with a rising tone when pronouncing "Loo".
+Hi! I am Junxiu Lu, and you can also call me Jason. 
+
+If you'd like to know how to pronounce my name, try "Jwin-shiow Loo", with a rising tone when pronouncing "Loo".
 
 Academic
 ------
