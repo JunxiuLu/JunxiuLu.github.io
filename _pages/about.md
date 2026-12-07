@@ -7,7 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am Junxiu Lu (卢俊秀), you can also call me Jason for convenience.
+Hi! I am Junxiu Lu (卢俊秀), and you can also call me Jason.
+If you'd like to know how to pronounce my name, try "Jwin-shiow Loo".
 
 Academic
 ------
