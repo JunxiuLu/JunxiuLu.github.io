@@ -43,7 +43,7 @@
   display: none;
 }
 
-/* Align navigation menu to the right */
+/* Navigation layout */
 
 .masthead__inner-wrap {
   width: 100%;
@@ -54,22 +54,21 @@
 }
 
 .greedy-nav {
-  display: flex;
-  align-items: center;
   width: 100%;
-}
-
-.greedy-nav .site-title {
-  flex-shrink: 0;
-  margin-right: auto;
 }
 
 .greedy-nav .visible-links {
   display: flex;
   align-items: center;
-  margin-left: auto;
+  width: 100%;
 }
 
-.greedy-nav .visible-links li {
-  display: block;
+/* Keep Junxiu Lu on the left */
+.greedy-nav .visible-links li:first-child {
+  margin-right: auto;
+}
+
+/* Keep other navigation items on the right */
+.greedy-nav .visible-links li:not(:first-child) {
+  flex-shrink: 0;
 }
