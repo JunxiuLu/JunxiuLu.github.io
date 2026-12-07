@@ -45,7 +45,6 @@
 
 /* Navigation layout */
 
-/* Make the navigation occupy the full width */
 .masthead__inner-wrap {
   width: 100%;
 }
@@ -58,18 +57,19 @@
   width: 100%;
 }
 
-/* Keep all navigation items in one horizontal row */
 .greedy-nav .visible-links {
   display: flex;
   align-items: center;
-  justify-content: flex-end;
-  width: auto;
+  width: 100%;
 }
 
-/* Push Junxiu Lu to the left */
+.greedy-nav .visible-links li {
+  flex-shrink: 0;
+}
+
+/* Push the first item to the left */
 .greedy-nav .visible-links li:first-child {
   margin-right: auto;
-  flex-shrink: 0;
 }
 
 /* Keep the remaining items on the right */
