@@ -50,9 +50,19 @@
 }
 
 .masthead__menu {
-  margin-left: auto;
+  width: 100%;
 }
 
 .greedy-nav {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.greedy-nav .site-title {
+  margin-right: auto;
+}
+
+.greedy-nav .visible-links {
   margin-left: auto;
 }
