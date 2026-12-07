@@ -38,35 +38,6 @@
     "layout/json_cv"
 ;
 
-/* Navigation layout */
-
-.masthead__inner-wrap {
-  width: 100%;
-}
-
-.masthead__menu {
-  width: 100%;
-}
-
-.greedy-nav {
-  width: 100%;
-}
-
-.greedy-nav .visible-links {
-  display: flex;
-  align-items: center;
-  width: 100%;
-}
-
-.greedy-nav .visible-links li {
-  flex-shrink: 0;
-}
-
-/* Push the first item to the left */
-.greedy-nav .visible-links li:first-child {
-  margin-right: auto;
-}
-
 /* Keep the remaining items on the right */
 .greedy-nav .visible-links li:not(:first-child) {
   flex-shrink: 0;
