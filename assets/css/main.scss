@@ -44,9 +44,9 @@
 }
 
 /* Align navigation menu to the right */
+
 .masthead__inner-wrap {
-  display: flex;
-  align-items: center;
+  width: 100%;
 }
 
 .masthead__menu {
@@ -60,9 +60,16 @@
 }
 
 .greedy-nav .site-title {
+  flex-shrink: 0;
   margin-right: auto;
 }
 
 .greedy-nav .visible-links {
+  display: flex;
+  align-items: center;
   margin-left: auto;
+}
+
+.greedy-nav .visible-links li {
+  display: block;
 }
