@@ -9,7 +9,7 @@ A little more about me beyond research.
 More about my name
 ------
 
-My Chinese name is **卢俊秀**, standing for Lu Junxiu (yes, we put family name first!).
+My Chinese name is **卢俊秀**, standing for "Lu Junxiu" (yes, we Chinese people put family name first!).
 
 My full name in pinyin is "Lú Jùnxiù". The approximate pronunciation would be "Loo Jyoon-shiow": with a second (rising) tone for "Loo", and a fourth (falling) tone for both "Jyoon" and "shiow".
 
