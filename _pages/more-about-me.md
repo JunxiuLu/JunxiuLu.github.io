@@ -7,7 +7,7 @@ toc: true
 
 A little more about me beyond research.
 
-# More about my name
+## More about my name
 
 My Chinese name is **卢俊秀**, standing for "Lu Junxiu" (yes, we Chinese people put family name first!). "Lú Jùnxiù" is my full name in pinyin. 
 
