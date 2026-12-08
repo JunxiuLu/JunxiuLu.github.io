@@ -17,6 +17,23 @@ As an ethnic Korean, I also have a Korean name **로준수**, or "Roh Junsoo", w
 
 But if what I have mentioned above sound a little tricky, don't worry — feel free to call me **Jason**! I have been using this English name since my very first English class in primary school, so it has become just as much a part of me as my Chinese name.
 
-More about things I enjoy
+More about my interests
 ------
 
+Calligraphy
+
+Painting
+
+Sports
+
+Music
+
+Language learning
+
+Cooking
+
+Travelling (with myself or Ethan)
+
+Visiting museums
+
+Playing with Cookie (my adorable cat)
