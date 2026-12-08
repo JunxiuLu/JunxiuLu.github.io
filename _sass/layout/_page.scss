@@ -413,7 +413,7 @@
 .page-toc {
   position: fixed;
   top: 125px;
-  right: clamp(20px, calc((100vw - 1500px) / 2), 64px);
+  right: 35px;
   width: 190px;
   max-height: calc(100vh - 155px);
   overflow-y: auto;
