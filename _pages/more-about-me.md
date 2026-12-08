@@ -2,6 +2,7 @@
 permalink: /more-about-me/
 title: "More about me"
 author_profile: true
+toc: true
 ---
 
 A little more about me beyond research.
