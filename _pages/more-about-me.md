@@ -7,8 +7,7 @@ toc: true
 
 A little more about me beyond research.
 
-More about my name
-------
+# More about my name
 
 My Chinese name is **卢俊秀**, standing for "Lu Junxiu" (yes, we Chinese people put family name first!). "Lú Jùnxiù" is my full name in pinyin. 
 
@@ -18,8 +17,7 @@ As an ethnic Korean, I also have a Korean name **로준수**, or "Roh Junsoo", w
 
 But if what I have mentioned above sound a little tricky, don't worry — feel free to call me **Jason**! I have been using this English name since my very first English class in primary school, so it has become just as much a part of me as my Chinese name.
 
-More about my interests
-------
+## More about my interests
 
 Calligraphy
 
