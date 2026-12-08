@@ -497,9 +497,14 @@
 }
 
 /* Hide TOC on smaller screens */
-@media (max-width: 1400px) {
-  .page-toc {
-    display: none;
-  }
+/* Force TOC visibility during debugging */
+#main .page-toc {
+  display: block !important;
+  position: fixed !important;
+  top: 125px !important;
+  right: 35px !important;
+  left: auto !important;
+  width: 190px !important;
+  z-index: 9999 !important;
 }
 
