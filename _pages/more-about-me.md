@@ -31,7 +31,7 @@ Language learning
 
 Cooking
 
-Travelling (with myself or Ethan)
+Travelling (by myself or with Ethan)
 
 Visiting museums
 
