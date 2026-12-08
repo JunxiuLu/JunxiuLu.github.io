@@ -42,3 +42,24 @@
 .greedy-nav .visible-links li:not(:first-child) {
   flex-shrink: 0;
 }
+
+
+/* Sticky Footer Layout */
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#main {
+  flex: 1 0 auto;
+}
+
+.page__footer {
+  flex-shrink: 0;
+}
+
