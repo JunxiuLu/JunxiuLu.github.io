@@ -8,9 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am Junxiu Lu, and you can also call me Jason. 
-
-If you'd like to know how to pronounce my name, try "Jyoon-shiow".
+Hi! I am Junxiu Lu, and you can also call me Jason.
 
 ## Academic
 I am a senior undergraduate student from Department of Automation / Xinya College, Tsinghua University, majoring in Automation. 
