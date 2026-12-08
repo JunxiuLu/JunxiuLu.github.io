@@ -44,7 +44,9 @@
 }
 
 
-/* Temporary Layout Test */
+/* ==========================================================================
+   Sticky Footer Layout
+   ========================================================================== */
 
 html {
   min-height: 100%;
@@ -52,15 +54,18 @@ html {
 
 body {
   min-height: 100vh;
-  /* Temporarily disable flex */
-  display: block;
+  display: flex;
+  flex-direction: column;
 }
 
 #main {
-  /* Temporarily disable flex growth */
-  flex: initial;
+  flex: 1 0 auto;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .page__footer {
-  flex-shrink: initial;
+  flex-shrink: 0;
+  margin-top: auto;
 }
+
