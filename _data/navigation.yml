@@ -15,13 +15,13 @@ main:
 #    url: /talks/    
 
 #  - title: "Teaching"
-#    url: /teaching/    
+#    url: /teaching/
+
+  - title: "More"
+    url: /more-about-me/
     
   - title: "CV"
     url: /files/CV_JunxiuLu_261126.pdf
     
 #  - title: "Guide"
 #    url: /markdown/
-
-  - title: "More About Me"
-    url: /more-about-me/
