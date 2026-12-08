@@ -15,9 +15,9 @@
   </div>
 </aside>
 
+
 <script>
 (function () {
-
   function initPageTOC() {
     const content = document.querySelector(".page__content");
     const toc = document.querySelector(".page-toc");
@@ -25,47 +25,42 @@
 
     if (!content || !toc || !list) return;
 
-    // 清空已有目录，避免重复生成
-    list.innerHTML = "";
-
-    // 获取正文中的二级和三级标题
+    // 获取所有二级和三级标题
     const headings = content.querySelectorAll("h2, h3");
+
+    // 清空目录
+    list.innerHTML = "";
 
     if (headings.length === 0) {
       toc.style.display = "none";
       return;
     }
 
+    // 生成目录
     headings.forEach(function (heading, index) {
-
       if (!heading.id) {
         heading.id = "section-" + index;
       }
 
       const li = document.createElement("li");
-
       li.className = "page-toc__item page-toc__item--" +
         heading.tagName.toLowerCase();
 
       const link = document.createElement("a");
-
       link.href = "#" + heading.id;
       link.textContent = heading.textContent.trim();
 
       li.appendChild(link);
       list.appendChild(li);
-
     });
 
-    // 当前章节高亮
+    // 高亮当前所在章节
     const links = list.querySelectorAll("a");
-    const headingElements = Array.from(headings);
 
     function updateActiveHeading() {
+      let activeHeading = headings[0];
 
-      let activeHeading = headingElements[0];
-
-      headingElements.forEach(function (heading) {
+      headings.forEach(function (heading) {
         if (heading.getBoundingClientRect().top <= 140) {
           activeHeading = heading;
         }
@@ -77,20 +72,17 @@
           link.getAttribute("href") === "#" + activeHeading.id
         );
       });
-
     }
 
     window.addEventListener("scroll", updateActiveHeading);
     updateActiveHeading();
-
   }
 
-  // 兼容 DOMContentLoaded 已经触发的情况
+  // 兼容脚本在 DOM 加载前后执行的情况
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initPageTOC);
   } else {
     initPageTOC();
   }
-
 })();
 </script>
