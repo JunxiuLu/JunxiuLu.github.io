@@ -397,3 +397,109 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+
+/* ==========================================================================
+   RIGHT-SIDE TABLE OF CONTENTS
+   ========================================================================== */
+
+/* Anchor offset for section navigation */
+.page__content h2,
+.page__content h3 {
+  scroll-margin-top: 100px;
+}
+
+/* TOC container */
+.page-toc {
+  position: fixed;
+  top: 125px;
+  right: clamp(20px, calc((100vw - 1500px) / 2), 64px);
+  width: 190px;
+  max-height: calc(100vh - 155px);
+  overflow-y: auto;
+  z-index: 10;
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Inner content */
+.page-toc__inner {
+  padding-left: 15px;
+  border-left: 1px solid var(--global-border-color, #e0e0e0);
+}
+
+/* TOC heading */
+.page-toc__title {
+  margin-bottom: 15px;
+  color: var(--global-text-color-light, #888);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+/* Back to top */
+.page-toc__top {
+  display: block;
+  margin-bottom: 18px;
+  color: var(--global-text-color, #555);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.page-toc__top:hover {
+  color: var(--global-link-color);
+}
+
+/* TOC list */
+.page-toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page-toc__item {
+  margin: 0 0 9px;
+  padding: 0;
+}
+
+.page-toc__item a {
+  display: block;
+  color: var(--global-text-color-light, #888);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.page-toc__item a:hover {
+  color: var(--global-link-color);
+}
+
+/* Third-level headings */
+.page-toc__item--h3 {
+  padding-left: 12px;
+  font-size: 12px;
+}
+
+/* Active section */
+.page-toc__item a.active {
+  color: var(--global-link-color);
+  font-weight: 700;
+}
+
+/* Scrollbar */
+.page-toc::-webkit-scrollbar {
+  width: 3px;
+}
+
+.page-toc::-webkit-scrollbar-thumb {
+  background: var(--global-border-color, #ddd);
+  border-radius: 3px;
+}
+
+/* Hide TOC on smaller screens */
+@media (max-width: 1400px) {
+  .page-toc {
+    display: none;
+  }
+}
+
