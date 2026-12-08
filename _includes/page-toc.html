@@ -1,14 +1,14 @@
 
-{% raw %}<aside class="page-toc" aria-label="Table of contents">
+<aside class="page-toc" aria-label="Table of contents">
   <div class="page-toc__inner">
 
     <div class="page-toc__title">ON THIS PAGE</div>
 
-    <a href="#top" class="page-toc__top">
+    <a href="#main" class="page-toc__top" id="page-toc-top">
       ↑ Back to top
     </a>
 
-    <nav id="page-toc-nav">
+    <nav aria-label="Page sections">
       <ul id="page-toc-list"></ul>
     </nav>
 
@@ -16,58 +16,116 @@
 </aside>
 
 <script>
-document.addEventListener("DOMContentLoaded", function () {
-  const content = document.querySelector(".page__content");
-  const toc = document.querySelector(".page-toc");
-  const list = document.getElementById("page-toc-list");
+(function () {
+  function initializeTOC() {
+    const content = document.querySelector(".page__content");
+    const toc = document.querySelector(".page-toc");
+    const list = document.getElementById("page-toc-list");
+    const topLink = document.getElementById("page-toc-top");
 
-  if (!content || !toc || !list) return;
+    if (!content || !toc || !list) return;
 
-  const headings = content.querySelectorAll("h2, h3");
+    const headings = Array.from(
+      content.querySelectorAll("h2, h3")
+    );
 
-  if (headings.length === 0) {
-    toc.style.display = "none";
-    return;
-  }
-
-  headings.forEach(function (heading, index) {
-    if (!heading.id) {
-      heading.id = "section-" + index;
+    if (headings.length === 0) {
+      toc.style.display = "none";
+      return;
     }
 
-    const li = document.createElement("li");
-    li.className = "page-toc__item page-toc__item--" +
-      heading.tagName.toLowerCase();
+    list.innerHTML = "";
 
-    const link = document.createElement("a");
-    link.href = "#" + heading.id;
-    link.textContent = heading.textContent.trim();
-
-    li.appendChild(link);
-    list.appendChild(li);
-  });
-
-  const links = list.querySelectorAll("a");
-  const headingElements = Array.from(headings);
-
-  function updateActiveHeading() {
-    let activeHeading = headingElements[0];
-
-    headingElements.forEach(function (heading) {
-      if (heading.getBoundingClientRect().top <= 140) {
-        activeHeading = heading;
+    headings.forEach(function (heading, index) {
+      if (!heading.id) {
+        heading.id = "page-section-" + index;
       }
+
+      const li = document.createElement("li");
+      li.className =
+        "page-toc__item page-toc__item--" +
+        heading.tagName.toLowerCase();
+
+      const link = document.createElement("a");
+      link.href = "#" + heading.id;
+      link.textContent = heading.textContent.trim();
+
+      li.appendChild(link);
+      list.appendChild(li);
     });
 
+    const links = Array.from(list.querySelectorAll("a"));
+
+    // Smooth scrolling for section links
     links.forEach(function (link) {
-      link.classList.toggle(
-        "active",
-        link.getAttribute("href") === "#" + activeHeading.id
-      );
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        const target = document.getElementById(
+          decodeURIComponent(link.hash.substring(1))
+        );
+
+        if (target) {
+          target.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+          });
+
+          history.replaceState(null, "", link.hash);
+        }
+      });
     });
+
+    // Back to top
+    if (topLink) {
+      topLink.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+
+        history.replaceState(
+          null,
+          "",
+          window.location.pathname + window.location.search
+        );
+      });
+    }
+
+    // Highlight current section
+    function updateActiveHeading() {
+      let activeIndex = 0;
+
+      headings.forEach(function (heading, index) {
+        if (heading.getBoundingClientRect().top <= 150) {
+          activeIndex = index;
+        }
+      });
+
+      links.forEach(function (link, index) {
+        link.classList.toggle(
+          "active",
+          index === activeIndex
+        );
+      });
+    }
+
+    window.addEventListener("scroll", updateActiveHeading, {
+      passive: true
+    });
+
+    updateActiveHeading();
   }
 
-  window.addEventListener("scroll", updateActiveHeading);
-  updateActiveHeading();
-});{% endraw %}
+  if (document.readyState === "loading") {
+    document.addEventListener(
+      "DOMContentLoaded",
+      initializeTOC
+    );
+  } else {
+    initializeTOC();
+  }
+})();
 </script>
