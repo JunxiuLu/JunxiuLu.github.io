@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am Junxiu, and you can also call me Jason.
+Hi! I'm Junxiu, and you can also call me Jason.
 
 ## Academic
 I am a senior undergraduate student from Department of Automation / Xinya College, Tsinghua University, majoring in Automation. 
