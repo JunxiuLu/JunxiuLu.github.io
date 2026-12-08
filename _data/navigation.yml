@@ -16,12 +16,12 @@ main:
 
 #  - title: "Teaching"
 #    url: /teaching/
-
-  - title: "More"
-    url: /more-about-me/
     
   - title: "CV"
     url: /files/CV_JunxiuLu_261126.pdf
+
+  - title: "More"
+    url: /more-about-me/
     
 #  - title: "Guide"
 #    url: /markdown/
