@@ -3,7 +3,7 @@
   <div class="page-toc__inner">
     <div class="page-toc__title">ON THIS PAGE</div>
 
-    <a href="#main" class="page-toc__top" id="page-toc-top">
+    <a href="#" class="page-toc__top" id="page-toc-top">
       ↑ Back to top
     </a>
 
@@ -21,6 +21,19 @@
     const list = document.getElementById("page-toc-list");
 
     if (!content || !toc || !list) return;
+
+    const topLink = document.getElementById("page-toc-top");
+
+    if (topLink) {
+      topLink.addEventListener("click", function (event) {
+       event.preventDefault();
+
+        window.scrollTo({
+          top: 0,
+          behavior: "smooth"
+        });
+      });
+    }
 
     const headings = content.querySelectorAll("h2, h3");
 
