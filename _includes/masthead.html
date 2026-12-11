@@ -7,7 +7,7 @@
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
             <a href="{{ '/' | relative_url }}"
-              onclick="event.preventDefault(); window.location.reload();">
+              onclick="event.preventDefault(); window.location.href = window.location.pathname;">
               {{ site.title }}
             </a>
           </li>
