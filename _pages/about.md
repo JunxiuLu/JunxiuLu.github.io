@@ -20,3 +20,13 @@ In Summer 2026, I joined [Hopkins Computational Imaging Group](https://hcig.wse.
 ## Personal
 
 In my spare time, I have many hobbies. I enjoy watercolor painting, doing sports, listening to music (especially K-pop!), visiting museums and exhibitions, having a random walk in the city, as well as playing with my phone.
+
+## Something else to say
+
+For a long time, I struggled with choosing my major and finding a direction for myself. There were moments when I regretted my choices, questioned whether I was on the right path, and found myself feeling discouraged and uncertain about the future.
+
+Even now, I cannot say that I have figured out exactly what I want to do with my life. But along the way, I have come to realize that perhaps we do not necessarily need to find a career which we are meant to pursue. Sometimes, finding a path that works, making peace with the uncertainty, and having the courage to keep walking it is meaningful in itself. I have also learnt that our worth does not have to be defined by our professional achievements or whether we have found our one true calling. We can still become good people, and find ways to discover and express our talents in other parts of life.
+
+I am still figuring things out, and perhaps that is okay.
+
+If you have ever felt this way, or you are struggling through something similar right now, please feel free to email me. It would mean a great deal to me if my presence or experiences could offer even a little support to someone who is still struggling to make sense of themselves and their future.
