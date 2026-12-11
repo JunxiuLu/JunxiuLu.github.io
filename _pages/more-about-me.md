@@ -19,7 +19,7 @@ But if what I have mentioned above sound a little tricky, don't worry — feel f
 
 ## More about my interests
 
-Calligraphy
+Shufa/书法 (Chinese Calligraphy)
 
 Painting
 
