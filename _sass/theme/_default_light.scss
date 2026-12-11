@@ -1,23 +1,65 @@
-$primary-color              : #648DB8;
 
-// Default light theme for the site
+/* ==========================================================================
+   DEFAULT THEME - WARM NEUTRAL GRAY LIGHT VERSION
+   ========================================================================== */
+
+/* Color codes used for the theme */
+$primary-color              : #648DB8;
+$gray                       : #858585;
+$dark-gray                  : #383B40;
+$darker-gray                : #383B40;
+$light-gray                 : mix(#fff, $gray, 50%);
+$lighter-gray               : #DEDEDA;
+
+/* Color codes used for the site */
+$danger-color               : #DC6666;
+$info-color                 : #648DB8;
+$notice-color               : #858585;
+$success-color              : #4D9B75;
+$warning-color              : #D99A42;
+
+/* Other basic settings for the template */
+$border-radius              : 4px;
+$box-shadow                 : 0 1px 1px rgba(30, 30, 30, 0.06);
+$global-transition          : all 0.2s ease-in-out;
+$masthead-height             : 70px;
+$navicon-width               : 28px;
+$navicon-height              : 4px;
+$sidebar-link-max-width      : 250px;
+$sidebar-screen-min-width    : 1024px;
+
+/* Default light theme for the site */
 :root {
     --global-base-color                 : #{$primary-color};
+
+    /* Background colors */
     --global-bg-color                   : #F0F0EF;
     --global-footer-bg-color            : #E9E9E6;
+
+    /* Border colors */
     --global-border-color               : #DEDEDA;
     --global-dark-border-color          : #C9C9C5;
-    --global-code-background-color      : #E9E9E6;
-    --global-code-text-color            : #{$darker-gray};
-    --global-fig-caption-color          : #{$dark-gray};
 
+    /* Code blocks */
+    --global-code-background-color      : #E8E9E7;
+    --global-code-text-color             : #{$darker-gray};
+
+    /* Figure captions */
+    --global-fig-caption-color          : #858585;
+
+    /* Links */
     --global-link-color                 : #648DB8;
     --global-link-color-hover           : #456F9B;
     --global-link-color-visited         : #829FBE;
 
+    /* Navigation */
     --global-masthead-link-color        : #{$dark-gray};
     --global-masthead-link-color-hover  : #648DB8;
+
+    /* Text */
     --global-text-color                 : #383B40;
     --global-text-color-light           : #858585;
+
+    /* Tables */
     --global-thead-color                : #E8E9E7;
 }
