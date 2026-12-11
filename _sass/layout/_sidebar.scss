@@ -323,6 +323,7 @@
   }
 }
 
+
 /* ==========================================================================
    RESPONSIVE SIDEBAR: switch at 1024px
    ========================================================================== */
@@ -342,65 +343,81 @@
     margin-right: 0;
   }
 
-  /* Center the author profile and stack its contents vertically */
+  /* Profile: avatar on the left, information on the right */
   .sidebar > div[itemscope] {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
+    display: grid;
+    grid-template-columns: 100px minmax(0, 1fr);
+    column-gap: 20px;
+    align-items: start;
+    text-align: left;
   }
 
-  .sidebar > div[itemscope] > div.author__avatar {
+  /* Avatar */
+  .sidebar .author__avatar {
     display: block;
-    width: auto;
+    width: 100px;
     height: auto;
-    margin-bottom: 10px;
+    margin: 0;
   }
 
-  .sidebar > div[itemscope] > div.author__content {
+  .sidebar .author__avatar img {
     display: block;
     width: 100%;
-    padding-left: 0;
-    padding-right: 0;
-    text-align: center;
+    max-width: 100px;
+    height: auto;
+    padding: 0;
+    border: 0;
+  }
+
+  /* Name and personal information */
+  .sidebar .author__content {
+    display: block;
+    width: auto;
+    padding: 0;
     line-height: 1.5;
+    text-align: left;
   }
 
   .sidebar .author__name {
-    margin-top: 0;
-    margin-bottom: 10px;
+    margin: 0 0 8px;
   }
 
   .sidebar .author__pronouns {
-    margin-top: 10px;
-    margin-bottom: 10px;
+    margin: 0 0 8px;
   }
 
   .sidebar .author__bio {
-    margin-top: 10px;
-    margin-bottom: 20px;
+    margin: 0 0 10px;
   }
 
-  /* Keep the mobile Follow dropdown */
-  .sidebar > div[itemscope] > .author__urls-wrapper {
+  /* Social links: directly below personal information */
+  .sidebar .author__urls-wrapper {
     display: block;
+    grid-column: 2;
     width: auto;
-    text-align: center;
+    text-align: left;
   }
 
+  /* Hide the Follow button */
   .sidebar .author__urls-wrapper button {
-    display: inline-block;
+    display: none;
   }
 
+  /* Show all social links directly */
   .sidebar .author__urls {
-    display: none;
-    position: absolute;
-    right: 0;
-    margin-top: 15px;
-    padding: 10px;
-    border: 1px solid var(--global-border-color);
-    border-radius: $border-radius;
-    background: var(--global-bg-color);
-    box-shadow: 0 0 10px rgba(#000, 0.25);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
   }
+
+  .sidebar .author__urls li {
+    white-space: normal;
+  }
+
 }
