@@ -343,14 +343,19 @@
     margin-right: 0;
   }
 
-  /* Profile: avatar on the left, information on the right */
   .sidebar > div[itemscope] {
-    display: grid;
-    grid-template-columns: 100px minmax(0, 1fr);
-    column-gap: 20px;
-    align-items: start;
-    text-align: left;
-  }
+  display: grid;
+  grid-template-columns: 100px minmax(0, 1fr);
+  column-gap: 20px;
+  align-items: start;
+  text-align: left;
+
+  /* Center the entire profile as a group */
+  width: fit-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
 
   /* Avatar */
   .sidebar .author__avatar {
