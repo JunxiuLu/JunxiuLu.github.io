@@ -368,7 +368,7 @@
     height: 150px;
     margin: 0;
     grid-column: 1;
-    grid-row: 1 / span 3;
+    grid-row: 1 / span 2;
   }
 
   .sidebar .author__avatar img {
@@ -384,12 +384,12 @@
   .sidebar .author__content {
     display: block;
     width: auto;
-    padding: 0;
+    padding: 12 px;
     line-height: 1.5;
     text-align: left;
     .sidebar .author__content {
     grid-column: 2;
-    grid-row: 2;
+    grid-row: 1;
 }
   }
 
@@ -412,7 +412,7 @@
     width: auto;
     text-align: left;
     grid-column: 2;
-    grid-row: 3;
+    grid-row: 2;
   }
 
   /* Hide the Follow button */
