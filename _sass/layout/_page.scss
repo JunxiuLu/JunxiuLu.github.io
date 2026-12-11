@@ -409,18 +409,24 @@
   scroll-margin-top: 100px;
 }
 
-/* TOC container */
 .page-toc {
   position: fixed;
   top: 125px;
-  right: 35px;
-  width: 190px;
+  right: max(20px, calc((100vw - 1500px) / 2));
+  width: 170px;
   max-height: calc(100vh - 155px);
   overflow-y: auto;
   z-index: 10;
 
   font-size: 13px;
   line-height: 1.6;
+}
+
+/* Hide TOC when the viewport is not wide enough */
+@media (max-width: 1400px) {
+  .page-toc {
+    display: none;
+  }
 }
 
 /* Inner content */
@@ -495,16 +501,3 @@
   background: var(--global-border-color, #ddd);
   border-radius: 3px;
 }
-
-/* Hide TOC on smaller screens */
-/* Force TOC visibility during debugging */
-#main .page-toc {
-  display: block !important;
-  position: fixed !important;
-  top: 125px !important;
-  right: 35px !important;
-  left: auto !important;
-  width: 190px !important;
-  z-index: 9999 !important;
-}
-
