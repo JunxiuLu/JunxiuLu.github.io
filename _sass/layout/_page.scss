@@ -423,7 +423,7 @@
 }
 
 /* Hide TOC when the viewport is not wide enough */
-@media (max-width: 924px) {
+@media (max-width: 1024px) {
   .page-toc {
     display: none;
   }
@@ -503,10 +503,10 @@
 }
 
 /* ==========================================================================
-   RESPONSIVE PAGE LAYOUT: switch at 924px
+   RESPONSIVE PAGE LAYOUT: switch at 1024px
    ========================================================================== */
 
-@media (max-width: 923px) {
+@media (max-width: 1023px) {
   .page {
     float: none;
     width: auto;
