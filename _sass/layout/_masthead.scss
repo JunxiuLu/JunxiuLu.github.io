@@ -73,10 +73,6 @@
   cursor: default;
 }
 
-.masthead__menu-item.selected:not(.masthead__menu-item--lg) a {
-  pointer-events: none;
-}
-
 .masthead__menu-item.selected a:hover {
   color: var(--global-text-color);
   border-bottom: 2px solid var(--global-text-color);
