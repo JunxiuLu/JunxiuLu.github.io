@@ -1,65 +1,23 @@
+$primary-color              : #648DB8;
 
-/* ==========================================================================
-   DEFAULT THEME - SOFT BLUE GRAY LIGHT VERSION
-   ========================================================================== */
-
-/* Color codes used for the theme */
-$primary-color              : #397D9B;
-$gray                       : #788494;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
-$lighter-gray               : mix(#fff, $gray, 90%);
-
-/* Color codes used for the site */
-$danger-color               : #DC6666;
-$info-color                 : #397D9B;
-$notice-color               : #788494;
-$success-color              : #4D9B75;
-$warning-color              : #D99A42;
-
-/* Other basic settings for the template */
-$border-radius              : 4px;
-$box-shadow                 : 0 1px 1px rgba(30, 41, 59, 0.06);
-$global-transition          : all 0.2s ease-in-out;
-$masthead-height            : 70px;
-$navicon-width              : 28px;
-$navicon-height             : 4px;
-$sidebar-link-max-width     : 250px;
-$sidebar-screen-min-width   : 1024px;
-
-/* Default light theme for the site */
+// Default light theme for the site
 :root {
     --global-base-color                 : #{$primary-color};
-
-    /* Background colors */
-    --global-bg-color                   : #F3F5F8;
-    --global-footer-bg-color            : #E9EEF3;
-
-    /* Border colors */
-    --global-border-color               : #DCE3EA;
-    --global-dark-border-color          : #C7D1DC;
-
-    /* Code blocks */
-    --global-code-background-color      : #E9EEF3;
+    --global-bg-color                   : #F0F0EF;
+    --global-footer-bg-color            : #E9E9E6;
+    --global-border-color               : #DEDEDA;
+    --global-dark-border-color          : #C9C9C5;
+    --global-code-background-color      : #E9E9E6;
     --global-code-text-color            : #{$darker-gray};
+    --global-fig-caption-color          : #{$dark-gray};
 
-    /* Figure captions */
-    --global-fig-caption-color          : #94A3B8;
+    --global-link-color                 : #648DB8;
+    --global-link-color-hover           : #456F9B;
+    --global-link-color-visited         : #829FBE;
 
-    /* Links */
-    --global-link-color                 : #397D9B;
-    --global-link-color-hover           : #285F79;
-    --global-link-color-visited         : #647D9B;
-
-    /* Navigation */
     --global-masthead-link-color        : #{$dark-gray};
-    --global-masthead-link-color-hover  : #397D9B;
-
-    /* Text */
-    --global-text-color                 : #344255;
-    --global-text-color-light           : #94A3B8;
-
-    /* Tables */
-    --global-thead-color                : #E9EEF3;
+    --global-masthead-link-color-hover  : #648DB8;
+    --global-text-color                 : #383B40;
+    --global-text-color-light           : #858585;
+    --global-thead-color                : #E8E9E7;
 }
