@@ -5,7 +5,7 @@ author_profile: true
 toc: true
 ---
 
-A little more about me beyond research.
+A little more about me.
 
 ## More about my name
 
