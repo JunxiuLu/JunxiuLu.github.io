@@ -423,7 +423,7 @@
 }
 
 /* Hide TOC when the viewport is not wide enough */
-@media (max-width: 1025px) {
+@media (max-width: 1024px) {
   .page-toc {
     display: none;
   }
@@ -500,4 +500,17 @@
 .page-toc::-webkit-scrollbar-thumb {
   background: var(--global-border-color, #ddd);
   border-radius: 3px;
+}
+
+/* ==========================================================================
+   RESPONSIVE PAGE LAYOUT: switch at 1024px
+   ========================================================================== */
+
+@media (max-width: 1023px) {
+  .page {
+    float: none;
+    width: auto;
+    margin-left: 0;
+    margin-right: 0;
+  }
 }

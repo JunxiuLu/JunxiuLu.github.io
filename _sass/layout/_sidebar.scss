@@ -322,3 +322,85 @@
     }
   }
 }
+
+/* ==========================================================================
+   RESPONSIVE SIDEBAR: switch at 1024px
+   ========================================================================== */
+
+@media (max-width: 1023px) {
+
+  /* Return the sidebar to normal document flow */
+  .sidebar {
+    position: static;
+    float: none;
+    width: auto;
+    max-width: none;
+    height: auto;
+    overflow: visible;
+    padding-top: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  /* Center the author profile and stack its contents vertically */
+  .sidebar > div[itemscope] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .sidebar > div[itemscope] > div.author__avatar {
+    display: block;
+    width: auto;
+    height: auto;
+    margin-bottom: 10px;
+  }
+
+  .sidebar > div[itemscope] > div.author__content {
+    display: block;
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+    text-align: center;
+    line-height: 1.5;
+  }
+
+  .sidebar .author__name {
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+
+  .sidebar .author__pronouns {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .sidebar .author__bio {
+    margin-top: 10px;
+    margin-bottom: 20px;
+  }
+
+  /* Keep the mobile Follow dropdown */
+  .sidebar > div[itemscope] > .author__urls-wrapper {
+    display: block;
+    width: auto;
+    text-align: center;
+  }
+
+  .sidebar .author__urls-wrapper button {
+    display: inline-block;
+  }
+
+  .sidebar .author__urls {
+    display: none;
+    position: absolute;
+    right: 0;
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid var(--global-border-color);
+    border-radius: $border-radius;
+    background: var(--global-bg-color);
+    box-shadow: 0 0 10px rgba(#000, 0.25);
+  }
+}
