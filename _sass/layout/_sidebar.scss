@@ -331,22 +331,26 @@
 @media (max-width: 1023px) {
 
   /* Return the sidebar to normal document flow */
-  .sidebar {
+  .sidebar,
+  .sidebar.sticky {
     position: static;
+    top: auto;
     float: none;
     width: auto;
     max-width: none;
     height: auto;
     overflow: visible;
     padding-top: 0;
+    margin-top: 0;
     margin-left: 0;
     margin-right: 0;
+    margin-bottom: 3em;
   }
 
   .sidebar > div[itemscope] {
   display: grid;
-  grid-template-columns: 100px minmax(0, 1fr);
-  column-gap: 48px;
+  grid-template-columns: 190px minmax(0, 1fr);
+  column-gap: 24px;
   align-items: start;
   text-align: left;
 
@@ -360,8 +364,8 @@
   /* Avatar */
   .sidebar .author__avatar {
     display: block;
-    width: 100px;
-    height: auto;
+    width: 190px;
+    height: 190px;
     margin: 0;
     grid-column: 1;
     grid-row: 1 / span 2;
@@ -370,8 +374,8 @@
   .sidebar .author__avatar img {
     display: block;
     width: 100%;
-    max-width: 100px;
-    height: auto;
+    max-width: 190px;
+    height: 190px;
     padding: 0;
     border: 0;
   }
