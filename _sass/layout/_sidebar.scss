@@ -384,13 +384,13 @@
   .sidebar .author__content {
     display: block;
     width: auto;
-    padding: 12 px;
+    padding: 12px 0 0;
     line-height: 1.5;
     text-align: left;
-    .sidebar .author__content {
+
     grid-column: 2;
     grid-row: 1;
-}
+    align-self: start;
   }
 
   .sidebar .author__name {
@@ -409,10 +409,9 @@
   .sidebar .author__urls-wrapper {
     display: block;
     grid-column: 2;
+    grid-row: 2;
     width: auto;
     text-align: left;
-    grid-column: 2;
-    grid-row: 2;
   }
 
   /* Hide the Follow button */
