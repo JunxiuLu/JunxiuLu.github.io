@@ -1,32 +1,35 @@
+
 /* ==========================================================================
-    DEFAULT THEME - DARK VERSION
-    ========================================================================== */
+   DEFAULT THEME - MIDNIGHT BLUE DARK VERSION
+   ========================================================================== */
 
 /* Color codes used for the theme */
-$primary-color              : #0ea1c5;
-$gray                       : #7a8288;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
+$primary-color              : #93C5FD;
 
-$background                 : #474747;
-$background-light           : mix(#fff, $background, 80%);
-$background-lighter         : mix(#fff, $background, 90%);
-$text                       : #ffffff;
-$link                       : #0ea1c5;
-$link-dark                  : mix(#000, $link, 25%);
-$link-light                 : mix(#fff, $link, 25%);
+$gray                       : #94A3B8;
+$dark-gray                  : #64748B;
+$darker-gray                : #475569;
+$light-gray                 : #CBD5E1;
+
+$background                 : #111827;
+$background-light           : #1E293B;
+$background-lighter         : #273449;
+
+$text                       : #E2E8F0;
+$link                       : #93C5FD;
+$link-dark                  : #BFDBFE;
+$link-light                 : #A5B4FC;
 
 /* Color codes used for the site */
-$danger-color               : #ee5f5b;
-$info-color                 : #2f7f93;
-$notice-color               : #7a8288;
-$success-color              : #62c462;
-$warning-color              : #f89406;
+$danger-color               : #F87171;
+$info-color                 : #38BDF8;
+$notice-color               : #94A3B8;
+$success-color              : #4ADE80;
+$warning-color              : #FBBF24;
 
 /* Other basic settings for the template */
 $border-radius              : 4px;
-$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
+$box-shadow                 : 0 1px 3px rgba(0, 0, 0, 0.25);
 $global-transition          : all 0.2s ease-in-out;
 $masthead-height            : 70px;
 $navicon-width              : 28px;
@@ -37,20 +40,35 @@ $sidebar-screen-min-width   : 1024px;
 /* Dark theme for the site */
 html[data-theme="dark"] {
     --global-base-color                 : #{$primary-color};
+
+    /* Background colors */
     --global-bg-color                   : #{$background};
     --global-footer-bg-color            : #{$background};
-    --global-border-color               : #{$light-gray};
-    --global-dark-border-color          : #{$background-light};
-    --global-code-background-color      : #fafafa;
-    --global-code-text-color            : #{$darker-gray};
-    --global-fig-caption-color          : #{$light-gray};
+    
+    /* Border colors */
+    --global-border-color               : #334155;
+    --global-dark-border-color          : #475569;
+
+    /* Code blocks */
+    --global-code-background-color      : #1E293B;
+    --global-code-text-color            : #E2E8F0;
+
+    /* Figure captions */
+    --global-fig-caption-color          : #94A3B8;
+
+    /* Links */
     --global-link-color                 : #{$link};
     --global-link-color-hover           : #{$link-dark};
     --global-link-color-visited         : #{$link-light};
+
+    /* Navigation */
     --global-masthead-link-color        : #{$text};
     --global-masthead-link-color-hover  : #{$primary-color};
-    --global-text-color                 : #{$text};
-    --global-text-color-light           : #f3f3f3;
-    --global-thead-color                : #{$background-lighter};
-}
 
+    /* Text */
+    --global-text-color                 : #{$text};
+    --global-text-color-light           : #CBD5E1;
+
+    /* Tables */
+    --global-thead-color                : #{$background-light};
+}
