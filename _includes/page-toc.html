@@ -18,10 +18,20 @@
 
 <script>
 (function () {
+  console.log("[TOC Debug] Script loaded");
+
   function initPageTOC() {
+    console.log("[TOC Debug] initPageTOC called");
+
     const content = document.querySelector(".page__content");
     const toc = document.querySelector(".page-toc");
     const list = document.getElementById("page-toc-list");
+
+    console.log("[TOC Debug] DOM elements:", {
+      content: !!content,
+      toc: !!toc,
+      list: !!list
+    });
 
     if (!content || !toc || !list) return;
 
