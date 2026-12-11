@@ -29,4 +29,4 @@ Even now, I cannot say that I have figured out exactly what I want to do with my
 
 I am still figuring things out, and perhaps that is okay.
 
-If you have ever felt this way, or you are struggling through something similar right now, please feel free to email me. It would mean a great deal to me if my presence or experiences could offer even a little support to someone who is still struggling to make sense of themselves and their future.
+If you have ever felt this way, or you are struggling through something similar right now, please feel free to email me. It would mean a great deal to me if my presence or experiences could offer even a little support to someone who is still trying to make sense of themselves and their future.
