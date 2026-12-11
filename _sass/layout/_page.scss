@@ -423,7 +423,7 @@
 }
 
 /* Hide TOC when the viewport is not wide enough */
-@media (max-width: 925px) {
+@media (max-width: 1025px) {
   .page-toc {
     display: none;
   }
