@@ -71,4 +71,10 @@ html[data-theme="dark"] {
 
     /* Tables */
     --global-thead-color                : #{$background-light};
+
+    /* Section headings */
+    .page__content h2 {
+    color: var(--global-link-color);
+    border-bottom-color: #D5DFE9;
+}
 }

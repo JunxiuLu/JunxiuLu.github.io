@@ -62,4 +62,10 @@ $sidebar-screen-min-width    : 1024px;
 
     /* Tables */
     --global-thead-color                : #E8E9E7;
+
+    /* Section headings */
+    .page__content h2 {
+        color: var(--global-link-color);
+        border-bottom-color: #3F4B59;
+    }
 }
