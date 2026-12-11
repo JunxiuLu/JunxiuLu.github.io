@@ -1,7 +1,6 @@
 
 <aside class="page-toc" aria-label="Table of contents">
   <div class="page-toc__inner">
-
     <div class="page-toc__title">ON THIS PAGE</div>
 
     <a href="#main" class="page-toc__top" id="page-toc-top">
@@ -11,34 +10,20 @@
     <nav aria-label="Page sections">
       <ul id="page-toc-list"></ul>
     </nav>
-
   </div>
 </aside>
 
-
 <script>
 (function () {
-  console.log("[TOC Debug] Script loaded");
-
   function initPageTOC() {
-    console.log("[TOC Debug] initPageTOC called");
-
     const content = document.querySelector(".page__content");
     const toc = document.querySelector(".page-toc");
     const list = document.getElementById("page-toc-list");
 
-    console.log("[TOC Debug] DOM elements:", {
-      content: !!content,
-      toc: !!toc,
-      list: !!list
-    });
-
     if (!content || !toc || !list) return;
 
-    // 获取所有二级和三级标题
     const headings = content.querySelectorAll("h2, h3");
 
-    // 清空目录
     list.innerHTML = "";
 
     if (headings.length === 0) {
@@ -46,14 +31,14 @@
       return;
     }
 
-    // 生成目录
     headings.forEach(function (heading, index) {
       if (!heading.id) {
         heading.id = "section-" + index;
       }
 
       const li = document.createElement("li");
-      li.className = "page-toc__item page-toc__item--" +
+      li.className =
+        "page-toc__item page-toc__item--" +
         heading.tagName.toLowerCase();
 
       const link = document.createElement("a");
@@ -64,7 +49,6 @@
       list.appendChild(li);
     });
 
-    // 高亮当前所在章节
     const links = list.querySelectorAll("a");
 
     function updateActiveHeading() {
@@ -88,7 +72,6 @@
     updateActiveHeading();
   }
 
-  // 兼容脚本在 DOM 加载前后执行的情况
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", initPageTOC);
   } else {
