@@ -364,8 +364,8 @@
   /* Avatar */
   .sidebar .author__avatar {
     display: block;
-    width: 150px;
-    height: 150px;
+    width: 120px;
+    height: 120px;
     margin: 0;
     grid-column: 1;
     grid-row: 1 / span 2;
@@ -374,8 +374,8 @@
   .sidebar .author__avatar img {
     display: block;
     width: 100%;
-    max-width: 150px;
-    height: 150px;
+    max-width: 120px;
+    height: 120px;
     padding: 0;
     border: 0;
   }
@@ -384,7 +384,7 @@
   .sidebar .author__content {
     display: block;
     width: auto;
-    padding: 12px 0 0;
+    padding: 15px 0 0;
     line-height: 1.5;
     text-align: left;
 
