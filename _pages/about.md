@@ -23,7 +23,7 @@ In my spare time, I have many hobbies. I enjoy watercolor painting, doing sports
 
 ## Something else to say
 
-For a long time, I struggled with choosing my major and finding my future direction. There were moments when I regretted my choices, questioned whether I was on the right path, and found myself feeling discouraged and uncertain about the future.
+For a long time, I struggled with choosing my major and finding a future direction. There were moments when I regretted my choices, questioned whether I was on the right path, and found myself feeling discouraged and uncertain about the future.
 
 Even now, I cannot say that I have figured out exactly what I want to do with my life. But along the way, I have come to realize that perhaps we do not necessarily need to find a career we are meant to pursue. Sometimes, finding a path that works, making peace with the uncertainty, and having the courage to keep going is meaningful in itself. Whatever path we choose, we can still become good people, and find ways to discover and express our talents in other parts of life.
 
