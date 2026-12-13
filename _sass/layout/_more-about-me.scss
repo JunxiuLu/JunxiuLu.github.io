@@ -1,0 +1,64 @@
+
+/*
+ * More About Me
+ * Styles for expandable interest items
+ */
+
+.interest-item {
+  margin: 0.8em 0;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+
+  // Clickable title
+  &__title {
+    display: flex;
+    align-items: center;
+    padding: 0.7em 1em;
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+
+    // Hide the browser's default marker
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::before {
+      content: "";
+      display: inline-block;
+      width: 0;
+      height: 0;
+      margin-right: 0.8em;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
+      border-left: 6px solid currentColor;
+      transition: transform 0.2s ease;
+    }
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.04);
+    }
+  }
+
+  // Rotate the arrow when expanded
+  &[open] > &__title::before {
+    transform: rotate(90deg);
+  }
+
+  // Expandable content area
+  &__content {
+    padding: 1em 1.5em;
+    background-color: rgba(0, 0, 0, 0.035);
+    border-top: 1px solid #e0e0e0;
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+}
