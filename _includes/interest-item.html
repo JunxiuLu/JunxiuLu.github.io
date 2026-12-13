@@ -5,9 +5,9 @@
   </summary>
 
   <div class="interest-item__content">
-    {% capture interest_content %}
-      {% include {{ include.content }} %}
-    {% endcapture %}
-    {{ interest_content | markdownify }}
+    {%- capture interest_content -%}
+{%- include {{ include.content }} -%}
+{%- endcapture -%}
+    {{ interest_content | strip | markdownify }}
   </div>
 </details>
