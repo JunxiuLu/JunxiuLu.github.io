@@ -1,0 +1,13 @@
+
+<details class="interest-item">
+  <summary class="interest-item__title">
+    {{ include.title }}
+  </summary>
+
+  <div class="interest-item__content">
+    {% capture interest_content %}
+      {% include {{ include.content }} %}
+    {% endcapture %}
+    {{ interest_content | markdownify }}
+  </div>
+</details>

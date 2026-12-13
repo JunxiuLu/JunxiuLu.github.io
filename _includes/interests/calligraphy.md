@@ -1,0 +1,1 @@
+I have practiced calligraphy on and off for many years, ever since my third year in primary school.

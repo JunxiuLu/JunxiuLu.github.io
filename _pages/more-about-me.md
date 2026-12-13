@@ -19,7 +19,10 @@ But if what I have mentioned above sound a little tricky, don't worry — feel f
 
 ## More about my interests
 
-Shufa/书法 (Chinese Calligraphy)
+{% include interest-item.html
+   title="Shufa / 书法 (Chinese Calligraphy)"
+   content="interests/calligraphy.md"
+%}
 
 Painting
 
